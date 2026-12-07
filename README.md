@@ -1,17 +1,18 @@
-# 童趣电视 (KidBox)
+# KidBox
 
-专为 **12 岁以下儿童** 设计的开源 Android TV 影视播放应用，支持直接读取 **本机存储 / U 盘** 与 **局域网 SMB (SMB2/3)** 视频资源，零广告、无需部署后台服务端。
+专为 **12 岁以下儿童** 设计的开源 Android TV 影视播放应用，支持直接读取 **本机存储 / U 盘** 与 **局域网 SMB (SMB2/3)** 视频资源，零广告、无需部署后台服务端。开发的初衷是目前电视的视频推荐、B站的自动播放等充斥着大量AI生成的低质短视频，影响儿童的专注力和审美。因此开发了一个完全不依赖互联网的视频聚合App，完全让孩子看家长允许范围内的视频。
 
 ## 界面预览
 
-### 首页海报墙（开启 TMDB 自动刮削）
+### 首页海报墙
 ![首页海报墙](docs/screenshots/home-tmdb.jpg)
 
-### 离线默认卡通封面（无网络 / 未开启刮削）
+### 离线卡通封面
 ![离线卡通封面](docs/screenshots/home-offline.jpg)
 
 ## 核心特性
 
+- **纯净播放**： 除了TMDB刮削和在线字幕匹配之外可以完全离线。
 - **极简大海报首页**：首页直接展示「继续观看」与「全部节目」5 列大海报墙，固定边框焦点零抖动、顺滑遥控滚屏。
 - **本地 & SMB2/3 高性能流式播放**：基于 **AndroidX Media3 1.8.0 (ExoPlayer)** + `smbj` 自定义异步预读 `DataSource`（64 KB 首块快速探测 + 6 × 1 MB 后台预读队列 + 同文件句柄复用），流畅直连播放 4K HDR 蓝光原盘与大体积 MP4/MKV。
 - **离线目录约定 + TMDB 中文刮削**：
@@ -26,7 +27,7 @@
 
 ## 快速安装
 
-### 方式一：让 AI Agent 一键安装与配置（推荐）
+### 方式一：Agent 安装与配置
 
 如果你正在使用 **Antigravity / Claude Code / Codex / Cursor / Gemini CLI** 等 AI Agent，且电视已开启「ADB 网络调试」，直接把下面这段话发给你的 Agent 即可自动完成下载、安装、连接局域网 SMB 与海报刮削：
 
@@ -42,7 +43,7 @@
    # 发现局域网开启 ADB 调试的电视（或直接使用已知电视 IP）
    adb mdns services
    adb connect <电视IP>:5555
-
+   
    # 下载最新 Release APK 并安装
    curl -L -o kidbox.apk https://github.com/rever4433/kidbox/releases/latest/download/kidbox-v1.0.0.apk
    adb -s <电视IP>:5555 install -r kidbox.apk
