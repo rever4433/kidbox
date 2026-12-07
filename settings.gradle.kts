@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "tv-kids"
+rootProject.name = "kidbox"
 include(":app")
