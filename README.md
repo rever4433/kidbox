@@ -22,11 +22,55 @@
 - **启动自动后台扫描**：默认开启（可在设置中关闭），新放入 SMB 的影片打开 App 自动增量同步，保留已有海报与播放进度。
 - **儿童防沉迷与护眼**：支持设置每日观看时长上限、单次连播集数上限、自动连播下一集；到点暂停并展示休息锁屏，家长可通过算术题或自定义 PIN 延长 15 分钟。
 
-## 下载安装
+---
+
+## 快速安装
+
+### 方式一：让 AI Agent 一键安装与配置（推荐）
+
+如果你正在使用 **Antigravity / Claude Code / Codex / Cursor / Gemini CLI** 等 AI Agent，且电视已开启「ADB 网络调试」，直接把下面这段话发给你的 Agent 即可自动完成下载、安装、连接局域网 SMB 与海报刮削：
+
+```text
+请帮我把 https://github.com/rever4433/kidbox 的最新 Release APK 下载下来，通过 adb 自动发现并安装到我局域网的电视上，然后帮我搜索局域网内可用的 SMB 视频共享目录并配置进电视 App 里。
+```
+
+<details>
+<summary>供 AI Agent 参考的自动化命令（ADB 发现、安装与免遥控器配置）</summary>
+
+1. **下载最新 Release APK 并安装到局域网电视**：
+   ```bash
+   # 发现局域网开启 ADB 调试的电视（或直接使用已知电视 IP）
+   adb mdns services
+   adb connect <电视IP>:5555
+
+   # 下载最新 Release APK 并安装
+   curl -L -o kidbox.apk https://github.com/rever4433/kidbox/releases/latest/download/kidbox-v1.0.0.apk
+   adb -s <电视IP>:5555 install -r kidbox.apk
+   ```
+
+2. **通过 ADB Intent 免遥控器直接添加 SMB 视频源并触发扫描**：
+   ```bash
+   # 访客免密 SMB 共享（如需账号密码可追加 --es smb_user <用户> --es smb_pass <密码> --es smb_path <子目录>）
+   adb -s <电视IP>:5555 shell am start -n com.tvkids.app/.MainActivity \
+     --es smb_host <SMB主机IP> \
+     --es smb_share <共享名> \
+     --es smb_name <显示名称> \
+     --ei smb_port 445
+   ```
+
+3. **通过 ADB Intent 免遥控器写入 TMDB 密钥并自动刮削海报**（可选）：
+   ```bash
+   adb -s <电视IP>:5555 shell am start -n com.tvkids.app/.MainActivity \
+     --es tmdb_key "<TMDB_BEARER_TOKEN_OR_V3_API_KEY>"
+   ```
+
+</details>
+
+### 方式二：手动下载 APK 安装
 
 直接前往 [Releases 页面](https://github.com/rever4433/kidbox/releases/latest) 下载最新的 `kidbox-v*.apk`，通过 U 盘或 ADB 安装到 Android TV / 电视盒子即可。
 
-## 编译与安装
+### 方式三：从源码编译
 
 ```bash
 # 编译 Release APK（使用 debug 签名方便本地安装）
