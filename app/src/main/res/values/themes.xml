@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.TvKids" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#121B33</item>
+        <item name="android:statusBarColor">#121B33</item>
+        <item name="android:navigationBarColor">#121B33</item>
+    </style>
+</resources>

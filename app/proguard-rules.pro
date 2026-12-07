@@ -1,0 +1,4 @@
+-keep class com.hierynomus.** { *; }
+-keep class com.tvkids.app.scanner.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn javax.security.**
