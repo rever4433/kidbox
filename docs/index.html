@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KidBox — 专为儿童打造的离线优先 Android TV 播放器</title>
+  <title>KidBox — 专为儿童打造的纯净 Android TV 播放器</title>
   <meta
     name="description"
     content="KidBox 是一款专为 12 岁以下儿童设计的开源 Android TV 影视播放应用。零广告、无需服务端，直连本机 U 盘与局域网 SMB2/3，支持 4K HDR、TMDB 中文刮削、在线字幕与家长防沉迷护眼锁。"
@@ -12,24 +12,22 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-
   <!-- Sticky Topbar -->
   <header class="topbar" data-topbar>
     <div class="shell topbar-inner">
       <a class="brand" href="#top" aria-label="KidBox 首页">
-        <img class="brand-logo" src="./assets/favicon.svg" alt="KidBox 图标" width="40" height="40" />
+        <img class="brand-logo" src="./assets/favicon.svg" alt="KidBox 图标" width="42" height="42" />
         <span class="brand-text">
           <strong>KidBox</strong>
-          <small>儿童纯净 Android TV 播放器</small>
+          <small>童趣纯净 Android TV 播放器</small>
         </span>
       </a>
 
       <nav class="desktop-nav" aria-label="主导航">
-        <a href="#capabilities">能力</a>
-        <a href="#modes">片源</a>
-        <a href="#preview">预览</a>
-        <a href="#releases">版本</a>
+        <a href="#capabilities">核心亮点</a>
+        <a href="#modes">片源玩法</a>
+        <a href="#preview">实机预览</a>
+        <a href="#releases">版本与初衷</a>
         <a href="#install">快速安装</a>
       </nav>
 
@@ -57,10 +55,10 @@
 
     <nav id="mobile-nav" class="mobile-nav" aria-label="移动端导航" data-mobile-nav>
       <div class="shell mobile-nav-inner">
-        <a href="#capabilities">能力地图</a>
-        <a href="#modes">片源与入口</a>
+        <a href="#capabilities">核心亮点</a>
+        <a href="#modes">片源玩法</a>
         <a href="#preview">实机预览</a>
-        <a href="#releases">架构与版本</a>
+        <a href="#releases">版本与初衷</a>
         <a href="#install">快速安装</a>
         <a
           href="https://github.com/rever4433/kidbox"
@@ -72,13 +70,21 @@
   </header>
 
   <main id="top">
-    <!-- Hero Section -->
+    <!-- Hero Section: Warm Starry Living Room Cinema -->
     <section class="hero">
+      <div class="hero-stars" aria-hidden="true">
+        <span class="star star-1">✦</span>
+        <span class="star star-2">★</span>
+        <span class="star star-3">✦</span>
+        <span class="star star-4">●</span>
+        <span class="star star-5">★</span>
+      </div>
+
       <div class="shell hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">
             <span class="pulse-dot" aria-hidden="true"></span>
-            <span>V1.0.0 · ANDROID TV · OPEN SOURCE</span>
+            <span>v1.0.0 · 开源免费 · 专为 12 岁以下儿童打造</span>
           </p>
 
           <h1>
@@ -88,72 +94,73 @@
           </h1>
 
           <p class="hero-lede">
-            KidBox 是一款专为 12 岁以下儿童设计的开源 Android TV 影视播放器：直连本机存储、U 盘与局域网 SMB，零广告、无需部署后台服务端，只播放家长精选的内容。
+            KidBox 是一款温暖、克制的开源 Android TV 影视播放器：直连本机存储、U 盘与局域网 SMB，零广告、无需部署服务端，把客厅大屏的选片权还给家长。
           </p>
 
           <div class="hero-actions">
             <a class="button button-primary" href="#install">
-              <span>快速安装与配置</span>
+              <span>快速装进客厅电视</span>
               <span aria-hidden="true">↓</span>
             </a>
             <a class="button button-quiet" href="#preview">
-              <span>看实机界面预览</span>
+              <span>看电视实机界面</span>
               <span aria-hidden="true">↓</span>
             </a>
           </div>
 
           <p class="hero-note">
             <strong>离线优先</strong>
-            <span>拒绝算法瀑布流与 AI 低质短视频；除可选 TMDB 刮削与在线字幕外，可完全断网运行。</span>
+            <span>拒绝算法瀑布流与 AI 低质短视频；除可选 TMDB 刮削与在线字幕外，可完全断网安心看。</span>
           </p>
         </div>
 
-        <aside class="hero-console" aria-label="KidBox 运行链路示意">
+        <aside class="hero-console" aria-label="客厅小影院运行示意">
           <div class="console-head">
-            <span class="console-status">
-              <i class="status-dot" aria-hidden="true"></i>
-              kidbox runtime
+            <span class="console-dots" aria-hidden="true">
+              <i class="dot-c-coral"></i>
+              <i class="dot-c-yellow"></i>
+              <i class="dot-c-mint"></i>
             </span>
-            <span class="console-meta">offline-first · ready</span>
+            <span class="console-status">客厅小影院 · 纯净模式</span>
           </div>
 
           <div class="console-prompt">
-            <span class="prompt-arrow" aria-hidden="true">❯</span>
-            <span>帮我把 KidBox 装到客厅电视并接入 NAS 动画库</span>
+            <span class="prompt-icon" aria-hidden="true">📺</span>
+            <span>把精选动画与纪录片，变成孩子专属海报墙</span>
             <span class="cursor" aria-hidden="true"></span>
           </div>
 
           <ol class="console-steps">
             <li>
-              <span class="step-num">01</span>
+              <span class="step-num step-num-mint">01</span>
               <div class="step-body">
-                <strong>发现电视并安装 APK</strong>
-                <small>ADB mDNS · Android TV 7.0+ · 零服务端</small>
+                <strong>直插 U 盘或连局域网 NAS</strong>
+                <small>支持本机存储与 SMB2/3 · 零后台服务端</small>
               </div>
-              <span class="step-badge badge-ok">OK</span>
+              <span class="step-badge badge-ok">即连即看</span>
             </li>
             <li>
-              <span class="step-num">02</span>
+              <span class="step-num step-num-blue">02</span>
               <div class="step-body">
-                <strong>直连 SMB2/3 异步预读</strong>
-                <small>64 KB 首块探测 · 6×1 MB 预读 · 4K HDR</small>
+                <strong>自动整理剧集、海报与字幕</strong>
+                <small>6×1 MB 异步预读 · 流畅播放 4K HDR</small>
               </div>
-              <span class="step-badge badge-ok">OK</span>
+              <span class="step-badge badge-blue">4K HDR</span>
             </li>
             <li>
-              <span class="step-num">03</span>
+              <span class="step-num step-num-amber">03</span>
               <div class="step-body">
-                <strong>启用护眼防沉迷边界</strong>
-                <small>每日时长 · 连播上限 · 算术题 / PIN 解锁</small>
+                <strong>护眼时长与连播上限守护</strong>
+                <small>到点温柔休息锁屏 · 算术题 / PIN 延长</small>
               </div>
-              <span class="step-badge badge-amber">SAFE</span>
+              <span class="step-badge badge-amber">护眼守护</span>
             </li>
           </ol>
 
           <a class="console-result" href="#preview">
             <div>
-              <span class="result-label">客厅纯净放映厅</span>
-              <strong>0 ads · 4K HDR</strong>
+              <span class="result-label">今日剩余观影时长</span>
+              <strong>30 分钟 · 0 广告</strong>
             </div>
             <span class="result-arrow" aria-hidden="true">↗</span>
           </a>
@@ -165,34 +172,34 @@
         <i class="ribbon-dot" aria-hidden="true"></i>
         <span>SMB2/3 4K 直连</span>
         <i class="ribbon-dot" aria-hidden="true"></i>
-        <span>海报与字幕刮削</span>
+        <span>大海报与在线字幕</span>
         <i class="ribbon-dot" aria-hidden="true"></i>
         <span>家长护眼防沉迷</span>
       </div>
     </section>
 
-    <!-- Section 01: Capabilities -->
-    <section id="capabilities" class="section-dark section-pad">
+    <!-- Section 01: Capabilities (Warm Cream with Pastel Toy-Block Cards) -->
+    <section id="capabilities" class="section-cream section-pad">
       <div class="shell">
-        <div class="section-heading">
+        <div class="section-heading heading-light">
           <div>
-            <p class="kicker">01 / 核心能力</p>
-            <h2>把客厅大屏，变回家长放心的放映厅。</h2>
+            <p class="kicker kicker-mint">01 / 核心亮点</p>
+            <h2>把客厅大屏，变回安心又好看的小小放映厅。</h2>
           </div>
-          <p class="section-aside">
-            不折腾 NAS 服务端，也不用担心推荐算法把孩子带进低质短视频循环。
+          <p class="section-aside section-aside-light">
+            不用折腾复杂媒体服务器，也不用担心推荐算法把孩子带进短视频循环。
           </p>
         </div>
 
         <div class="capability-grid">
-          <article class="capability-card capability-featured">
+          <article class="capability-card card-mint">
             <div class="card-top">
-              <span class="capability-icon icon-teal" aria-hidden="true">▶</span>
+              <span class="capability-icon icon-mint" aria-hidden="true">🎬</span>
               <span class="card-index">01</span>
             </div>
-            <h3>极简海报墙与高性能播放</h3>
+            <h3>极简大海报与 4K 流畅播放</h3>
             <p>
-              首页直达「继续观看」与「全部节目」5 列大海报墙，固定边框焦点零抖动。基于 Media3 1.8.0 与自定义 <code>smbj</code> 异步预读引擎，流畅直播 4K HDR 蓝光原盘与大体积 MKV/MP4。
+              首页直达「继续观看」与「全部节目」5 列大海报墙，固定边框焦点零抖动。基于 Media3 1.8.0 与自定义 <code>smbj</code> 异步预读引擎，流畅播放 4K HDR 蓝光原盘与大体积 MKV/MP4。
             </p>
             <div class="tag-list">
               <span>Media3 1.8.0</span>
@@ -206,14 +213,14 @@
             </div>
           </article>
 
-          <article class="capability-card">
+          <article class="capability-card card-yellow">
             <div class="card-top">
-              <span class="capability-icon icon-amber" aria-hidden="true">✦</span>
+              <span class="capability-icon icon-yellow" aria-hidden="true">✨</span>
               <span class="card-index">02</span>
             </div>
-            <h3>离线目录整理与在线刮削</h3>
+            <h3>离线乖乖整理，在线更精致</h3>
             <p>
-              离线模式自动识别子文件夹剧集并按集数自然排序，散落电影自动清洗片名；支持本地 <code>poster.jpg</code> 与自动截帧，也支持 TMDB 直连刮削中文海报与一键在线匹配多编码字幕。
+              离线模式自动识别子文件夹剧集并按集数自然排序，散落电影自动清洗片名；支持本地 <code>poster.jpg</code> 与自动截帧，也支持 TMDB 直连刮削中文海报与一键在线匹配防乱码字幕。
             </p>
             <div class="tag-list">
               <span>TMDB 直连</span>
@@ -227,14 +234,14 @@
             </div>
           </article>
 
-          <article class="capability-card">
+          <article class="capability-card card-coral">
             <div class="card-top">
-              <span class="capability-icon icon-coral" aria-hidden="true">◷</span>
+              <span class="capability-icon icon-coral" aria-hidden="true">⏰</span>
               <span class="card-index">03</span>
             </div>
-            <h3>儿童防沉迷与护眼边界</h3>
+            <h3>温柔的护眼防沉迷与家长锁</h3>
             <p>
-              支持按家庭习惯设置每日观看时长上限、单次连播集数上限与自动连播开关。到点自动暂停并呈现休息锁屏，家长可通过算术题或自定义 PIN 延长 15 分钟。
+              自由设置每日观看时长上限、单次连播集数上限与自动连播开关。到点自动暂停并弹出休息锁屏，家长通过算术题或自定义 PIN 即可延长 15 分钟。
             </p>
             <div class="tag-list">
               <span>每日限额</span>
@@ -243,7 +250,7 @@
               <span>PIN / 算术锁</span>
             </div>
             <div class="card-foot">
-              <span>让规则替家长开口，减少抢遥控器冲突</span>
+              <span>让约定替家长开口，减少抢遥控器冲突</span>
               <span aria-hidden="true">→</span>
             </div>
           </article>
@@ -251,36 +258,36 @@
 
         <div class="principles-strip">
           <div class="principle-item">
-            <span class="principle-badge">A</span>
+            <span class="principle-badge badge-p-mint">A</span>
             <div>
               <strong>内容边界清晰</strong>
-              <p>只呈现家长放入的片单，零推荐流、零开屏广告</p>
+              <p>只呈现家长精挑细选的片单，零推荐流、零开屏广告</p>
             </div>
           </div>
           <div class="principle-item">
-            <span class="principle-badge">B</span>
+            <span class="principle-badge badge-p-yellow">B</span>
             <div>
               <strong>零后台依赖</strong>
               <p>不要求部署 Jellyfin / Emby，普通共享目录即可起播</p>
             </div>
           </div>
           <div class="principle-item">
-            <span class="principle-badge">C</span>
+            <span class="principle-badge badge-p-coral">C</span>
             <div>
-              <strong>大屏遥控友好</strong>
-              <p>专为电视方向键导航打磨，小朋友也能独立选片</p>
+              <strong>小朋友也会用</strong>
+              <p>专为大屏方向键打磨，图标清晰、焦点明确不迷路</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 02: Modes & Sources (Warm Paper) -->
-    <section id="modes" class="section-paper section-pad">
+    <!-- Section 02: Modes & Sources (Soft Sky Blue Bento Grid) -->
+    <section id="modes" class="section-sky section-pad">
       <div class="shell">
-        <div class="section-heading heading-paper">
+        <div class="section-heading heading-light">
           <div>
-            <p class="kicker">02 / 一套播放器，多种片源与配置方式</p>
+            <p class="kicker kicker-blue">02 / 多种片源与省心玩法</p>
             <h2>从 U 盘直插，到局域网 NAS 自动增量同步。</h2>
           </div>
           <a class="paper-link" href="#install">查看安装与配置方式 ↓</a>
@@ -289,7 +296,7 @@
         <div class="entrance-grid">
           <article class="entrance-card entrance-main">
             <div class="entrance-label">
-              <span class="dot dot-teal" aria-hidden="true"></span>
+              <span class="dot dot-amber" aria-hidden="true"></span>
               <span>AI AGENT 一键代装</span>
             </div>
             <h3>连遥控器都不用按。</h3>
@@ -301,7 +308,7 @@
 
           <article class="entrance-card">
             <div class="entrance-label">
-              <span class="dot dot-amber" aria-hidden="true"></span>
+              <span class="dot dot-teal" aria-hidden="true"></span>
               <span>局域网 SMB2/3</span>
             </div>
             <h3>NAS 与路由器共享</h3>
@@ -338,26 +345,32 @@
       </div>
     </section>
 
-    <!-- Section 03: Real TV Screenshots Preview (Sage Paper) -->
-    <section id="preview" class="section-sage section-pad">
+    <!-- Section 03: Real TV Screenshots Preview (Soft Mint Candy Surface + TV Bezel) -->
+    <section id="preview" class="section-mint section-pad">
       <div class="shell">
-        <div class="section-heading heading-paper">
+        <div class="section-heading heading-light">
           <div>
-            <p class="kicker">03 / 实机界面预览</p>
-            <h2>在线刮削与完全离线，两种模式同样克制好看。</h2>
+            <p class="kicker kicker-mint">03 / 电视实机界面预览</p>
+            <h2>在线刮削与完全离线，两种模式都清爽好看。</h2>
           </div>
-          <p class="section-aside section-aside-paper">Android TV · 5-column poster wall · real capture</p>
+          <p class="section-aside section-aside-light">Android TV · 5 列大海报墙 · 真机实拍</p>
         </div>
 
         <div class="sample-layout">
           <div class="sample-stage">
-            <div class="sample-preview" data-preview-frame>
-              <img
-                id="preview-image"
-                src="./screenshots/home-tmdb.jpg"
-                alt="KidBox 首页 TMDB 高清海报墙实机截图"
-                loading="lazy"
-              />
+            <div class="tv-frame">
+              <div class="sample-preview" data-preview-frame>
+                <img
+                  id="preview-image"
+                  src="./screenshots/home-tmdb.jpg"
+                  alt="KidBox 首页 TMDB 高清海报墙实机截图"
+                  loading="lazy"
+                />
+              </div>
+              <div class="tv-chin" aria-hidden="true">
+                <span class="tv-led"></span>
+                <span class="tv-brand">KIDBOX TV</span>
+              </div>
             </div>
 
             <div class="preview-toolbar">
@@ -370,7 +383,7 @@
                   data-preview-tab="tmdb"
                   data-src="./screenshots/home-tmdb.jpg"
                   data-alt="KidBox 首页 TMDB 高清海报墙实机截图"
-                  data-caption="TMDB 中文刮削模式：展示高清电影海报、右上角今日剩余时长与固定黄色焦点框。"
+                  data-caption="TMDB 中文刮削模式：展示高清电影海报、右上角今日剩余时长与温暖的黄色焦点框。"
                 >
                   <span class="dot dot-teal" aria-hidden="true"></span>
                   <span>TMDB 海报墙</span>
@@ -398,14 +411,14 @@
               >查看高清原图 ↗</a>
             </div>
             <p id="preview-caption" class="preview-caption">
-              TMDB 中文刮削模式：展示高清电影海报、右上角今日剩余时长与固定黄色焦点框。
+              TMDB 中文刮削模式：展示高清电影海报、右上角今日剩余时长与温暖的黄色焦点框。
             </p>
           </div>
 
           <div class="sample-summary">
             <span class="paper-badge">真机实拍 · 所见即所得</span>
             <p class="sample-lede">
-              打开即见大尺寸海报墙与右上角「今日剩余时长」倒计时，没有复杂二级菜单，没有弹窗诱导，小朋友拿遥控器方向键就能轻松选片。
+              打开即见大尺寸海报墙与右上角「今日剩余时长」倒计时，没有复杂二级菜单，没有弹窗诱导，小朋友拿着遥控器方向键就能自己选片。
             </p>
 
             <div class="sample-metrics">
@@ -429,7 +442,7 @@
 
             <div class="sample-actions">
               <a
-                class="button button-dark"
+                class="button button-navy"
                 href="https://github.com/rever4433/kidbox/releases/latest"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -450,32 +463,32 @@
 
         <div class="artifact-row" aria-label="细节体验亮点">
           <div class="artifact-item">
-            <span class="artifact-name">继续观看</span>
-            <small>按剧集自动记录播放进度，下次打开一键续播</small>
+            <span class="artifact-name">▶ 继续观看</span>
+            <small>按剧集自动记录播放进度，下次打开一键接着看</small>
           </div>
           <div class="artifact-item">
-            <span class="artifact-name">HDR 状态徽标</span>
+            <span class="artifact-name">✨ HDR 状态徽标</span>
             <small>起播低调提示分辨率与 HDR10 / HLG / Dolby Vision，5 秒自动隐藏</small>
           </div>
           <div class="artifact-item">
-            <span class="artifact-name">启动增量扫描</span>
+            <span class="artifact-name">🔄 启动增量扫描</span>
             <small>默认开启，NAS 新增影片自动入库，保留原有海报与记录</small>
           </div>
           <div class="artifact-item">
-            <span class="artifact-name">休息锁屏</span>
-            <small>到点温柔暂停，家长通过算术题或自定义 PIN 延长 15 分钟</small>
+            <span class="artifact-name">🌙 温柔休息锁屏</span>
+            <small>到点自动暂停，家长通过算术题或自定义 PIN 延长 15 分钟</small>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 04: Architecture & Releases (Dark) -->
-    <section id="releases" class="section-dark section-pad">
+    <!-- Section 04: Architecture & Releases (Cozy Starry Navy) -->
+    <section id="releases" class="section-navy section-pad">
       <div class="shell">
         <div class="section-heading">
           <div>
-            <p class="kicker">04 / 版本与技术演进</p>
-            <h2>原生轻量架构，每一处都为客厅大屏打磨。</h2>
+            <p class="kicker kicker-yellow">04 / 版本与开发初衷</p>
+            <h2>轻量原生架构，每一处都为孩子的专注与审美着想。</h2>
           </div>
           <a
             class="text-link"
@@ -494,7 +507,7 @@
             <div class="release-body">
               <div class="release-title-row">
                 <h3>首个开源正式版与 AI Agent 自动化接入</h3>
-                <span class="current-pill">current</span>
+                <span class="current-pill">最新正式版</span>
               </div>
               <ul>
                 <li>基于 Kotlin + Jetpack Compose + AndroidX TV Material 1.0 + Media3 1.8.0 构建，支持 Android 7.0 – 15（API 24–35）。</li>
@@ -510,9 +523,9 @@
               <time>Media3 + smbj</time>
             </div>
             <div class="release-body">
-              <h3>自定义 SMB2/3 异步预读 DataSource</h3>
+              <h3>自定义 SMB2/3 异步预读引擎</h3>
               <p>
-                针对电视端直连局域网大码率视频容易起播慢、快进卡顿的问题，实现 64 KB 首块快速探测 + 6 × 1 MB 后台预读队列 + 同文件句柄复用，稳定撑起 4K HDR 蓝光原盘播放。
+                针对电视端直连局域网大码率视频容易起播慢、快进卡顿的问题，实现 64 KB 首块快速探测 + 6 × 1 MB 后台预读队列 + 同文件句柄复用，稳定流畅播放 4K HDR 蓝光原盘。
               </p>
             </div>
           </li>
@@ -533,21 +546,21 @@
       </div>
     </section>
 
-    <!-- Section 05: Quick Install & ADB Automation (Warm Paper) -->
-    <section id="install" class="section-paper section-pad">
+    <!-- Section 05: Quick Install & ADB Automation (Warm Apricot Paper) -->
+    <section id="install" class="section-apricot section-pad">
       <div class="shell">
-        <div class="section-heading heading-paper">
+        <div class="section-heading heading-light">
           <div>
-            <p class="kicker">05 / 快速安装与自动化配置</p>
-            <h2>三种方式装进客厅电视，支持 AI Agent 全程代劳。</h2>
+            <p class="kicker kicker-coral">05 / 三分钟快速安装</p>
+            <h2>选你最顺手的方式装进电视，也支持 AI 全程代劳。</h2>
           </div>
-          <p class="section-aside section-aside-paper">agent-ready · apk · source build</p>
+          <p class="section-aside section-aside-light">AI Agent · APK 直装 · 源码编译</p>
         </div>
 
         <div class="store-summary">
           <div class="store-count">
             <strong>03</strong>
-            <span>install paths · Android TV / 电视盒子</span>
+            <span>种安装方式 · 支持 Android TV 与电视盒子</span>
           </div>
           <a
             class="paper-link"
@@ -561,12 +574,12 @@
         <article class="skills-feature">
           <div class="feature-left">
             <div class="feature-head">
-              <span class="paper-badge">推荐方式 · 零遥控器输入</span>
+              <span class="paper-badge badge-warm">推荐方式 · 不用按遥控器</span>
               <span class="ver-tag">ADB Intent</span>
             </div>
             <h3>AI Agent 自动安装与配置</h3>
             <p>
-              只要电视已开启「ADB 网络调试」，把右侧这段话直接发给你的 AI 编程助手，它就会自动发现局域网电视、下载最新 Release APK、安装并帮你扫描配置 SMB 共享目录。
+              只要电视已开启「ADB 网络调试」，把右侧这段话直接发给你的 AI 助手，它就会自动发现局域网电视、下载最新 Release APK、安装并帮你扫描配置 SMB 共享目录。
             </p>
             <div class="skill-stats">
               <div>
@@ -584,7 +597,7 @@
             </div>
             <div class="feature-actions">
               <button
-                class="button button-dark"
+                class="button button-primary"
                 type="button"
                 data-copy-target="agent-prompt"
               >复制给 Agent 的提示词</button>
@@ -599,7 +612,7 @@
 
           <div class="feature-right">
             <div class="terminal-bar">
-              <span>agent prompt · copy &amp; send</span>
+              <span>✨ agent prompt · 复制发送即可</span>
               <span class="terminal-hint">自然语言指令</span>
             </div>
             <pre id="agent-prompt" class="terminal-code"><code>请帮我把 https://github.com/rever4433/kidbox 的最新 Release APK 下载下来，通过 adb 自动发现并安装到我局域网的电视上，然后帮我搜索局域网内可用的 SMB 视频共享目录并配置进电视 App 里。</code></pre>
@@ -613,7 +626,7 @@
         <div class="skill-grid">
           <article class="skill-card">
             <div class="skill-card-head">
-              <strong>手动下载 APK</strong>
+              <strong>📦 手动下载 APK</strong>
               <span>v1.0.0</span>
             </div>
             <p>
@@ -629,7 +642,7 @@
 
           <article class="skill-card">
             <div class="skill-card-head">
-              <strong>ADB 免遥控配片源</strong>
+              <strong>⚡ ADB 免遥控配片源</strong>
               <span>Intent</span>
             </div>
             <p>
@@ -640,7 +653,7 @@
 
           <article class="skill-card">
             <div class="skill-card-head">
-              <strong>从源码本地编译</strong>
+              <strong>🛠️ 从源码本地编译</strong>
               <span>JDK 17</span>
             </div>
             <p>
@@ -653,7 +666,7 @@
         <!-- Interactive Command Panel -->
         <div id="cli-panel" class="install-panel">
           <div class="install-info">
-            <p class="kicker">INSTALL / 03 COMMANDS</p>
+            <p class="kicker kicker-mint">INSTALL / 03 COMMANDS</p>
             <h3>下载、安装、配片源，三条命令走通。</h3>
             <p>
               选择下方对应场景即可查看并一键复制命令。将 <code>&lt;电视IP&gt;</code>、<code>&lt;SMB主机IP&gt;</code> 替换为局域网实际地址即可执行。
@@ -727,8 +740,8 @@ adb -s &lt;电视IP&gt;:5555 shell am start -n com.tvkids.app/.MainActivity \
     <section class="closing-cta">
       <div class="shell closing-inner">
         <div>
-          <p class="kicker">PURE SCREEN FOR KIDS</p>
-          <h2>把客厅电视，还给好内容。</h2>
+          <p class="kicker kicker-yellow">PURE SCREEN FOR KIDS</p>
+          <h2>把客厅电视，还给好内容与好陪伴。</h2>
           <p>没有广告弹窗，没有算法诱导，只有你亲手挑给孩子的好动画与纪录片。</p>
         </div>
         <div class="closing-actions">
@@ -754,10 +767,10 @@ adb -s &lt;电视IP&gt;:5555 shell am start -n com.tvkids.app/.MainActivity \
     <div class="shell">
       <div class="footer-top">
         <div class="brand">
-          <img class="brand-logo" src="./assets/favicon.svg" alt="KidBox 图标" width="36" height="36" />
+          <img class="brand-logo" src="./assets/favicon.svg" alt="KidBox 图标" width="38" height="38" />
           <span class="brand-text">
             <strong>KidBox</strong>
-            <small>儿童纯净 Android TV 播放器</small>
+            <small>童趣纯净 Android TV 播放器</small>
           </span>
         </div>
 
