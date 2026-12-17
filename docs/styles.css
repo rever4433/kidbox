@@ -984,6 +984,10 @@ button {
   grid-column: span 2;
 }
 
+.entrance-full {
+  grid-column: 1 / -1;
+}
+
 .entrance-label {
   display: inline-flex;
   align-items: center;
@@ -1965,7 +1969,8 @@ button {
 
   .card-mint,
   .entrance-main,
-  .entrance-wide {
+  .entrance-wide,
+  .entrance-full {
     grid-column: auto;
   }
 

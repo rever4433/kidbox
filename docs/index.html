@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KidBox — 专为儿童打造的纯净 Android TV 播放器</title>
+  <title>KidBox — 专为儿童打造的纯净 Android TV &amp; 移动双端播放器</title>
   <meta
     name="description"
-    content="KidBox 是一款专为 12 岁以下儿童设计的开源 Android TV 影视播放应用。零广告、无需服务端，直连本机 U 盘与局域网 SMB2/3，支持 4K HDR、TMDB 中文刮削、在线字幕与家长防沉迷护眼锁。"
+    content="KidBox 是一款专为 12 岁以下儿童设计的开源 Android TV 与手机平板影视播放及家庭管理应用。零广告，支持本机 U 盘、局域网 SMB2/3、TMDB 中文刮削、在线字幕、家长防沉迷锁与可选 B 站家庭管理服务端。"
   />
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="./assets/kidbox-icon.png" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -16,10 +16,10 @@
   <header class="topbar" data-topbar>
     <div class="shell topbar-inner">
       <a class="brand" href="#top" aria-label="KidBox 首页">
-        <img class="brand-logo" src="./assets/favicon.svg" alt="KidBox 图标" width="42" height="42" />
+        <img class="brand-logo" src="./assets/kidbox-icon.png" alt="KidBox 图标" width="42" height="42" />
         <span class="brand-text">
           <strong>KidBox</strong>
-          <small>童趣纯净 Android TV 播放器</small>
+          <small>童趣纯净 Android TV &amp; 移动播放器</small>
         </span>
       </a>
 
@@ -84,7 +84,7 @@
         <div class="hero-copy">
           <p class="eyebrow">
             <span class="pulse-dot" aria-hidden="true"></span>
-            <span>v1.0.0 · 开源免费 · 专为 12 岁以下儿童打造</span>
+            <span>开源免费 · Android TV &amp; 手机平板双端 · 专为 12 岁以下儿童打造</span>
           </p>
 
           <h1>
@@ -94,7 +94,7 @@
           </h1>
 
           <p class="hero-lede">
-            KidBox 是一款温暖、克制的开源 Android TV 影视播放器：直连本机存储、U 盘与局域网 SMB，零广告、无需部署服务端，把客厅大屏的选片权还给家长。
+            KidBox 是一款温暖、克制的开源 Android TV 与移动双端影视播放器：支持直连本机存储、U 盘与局域网 SMB，也可按需搭配轻量家庭服务端推送 B 站精选片单并远程管控观看时长，零广告把选片权还给家长。
           </p>
 
           <div class="hero-actions">
@@ -172,9 +172,9 @@
         <i class="ribbon-dot" aria-hidden="true"></i>
         <span>SMB2/3 4K 直连</span>
         <i class="ribbon-dot" aria-hidden="true"></i>
-        <span>大海报与在线字幕</span>
+        <span>TV &amp; 手机平板双端</span>
         <i class="ribbon-dot" aria-hidden="true"></i>
-        <span>家长护眼防沉迷</span>
+        <span>B站精选与远程守护</span>
       </div>
     </section>
 
@@ -341,6 +341,18 @@
             </p>
             <code class="entrance-cmd">HDR10 / HLG / Dolby Vision · UTF-8 / UTF-16 / GB18030</code>
           </article>
+
+          <article class="entrance-card entrance-full">
+            <div class="entrance-label">
+              <span class="dot dot-teal" aria-hidden="true"></span>
+              <span>家庭服务端 &amp; 移动双端（近期新特性）</span>
+            </div>
+            <h3>B 站精选片单推送 + 手机端远程管理与画中画</h3>
+            <p>
+              搭配轻量自托管 <code>server/</code>（FastAPI + Docker，8099 端口），家长可在手机或浏览器中扫码登录 B 站、按 BV 号或收藏夹同步节目并定向推送给指定 TV，实时查看观看记录与远程调整时长限额；App 同步支持手机/平板竖屏浏览、前台播放服务（<code>MediaSessionService</code>）、画中画（PiP）与 WorkManager 定时自动同步。
+            </p>
+            <code class="entrance-cmd">cd server &amp;&amp; docker compose up -d --build  # http://&lt;主机IP&gt;:8099</code>
+          </article>
         </div>
       </div>
     </section>
@@ -501,13 +513,30 @@
         <ol class="release-timeline">
           <li class="release-item is-current">
             <div class="release-meta">
+              <span class="release-ver">Next</span>
+              <time>近期新特性</time>
+            </div>
+            <div class="release-body">
+              <div class="release-title-row">
+                <h3>B 站家庭管理服务端、双端自适应与品牌视觉升级</h3>
+                <span class="current-pill">Feature 更新</span>
+              </div>
+              <ul>
+                <li>启用全新 KidBox 品牌 Logo 与自适应 APK 应用图标（Adaptive Icon + 圆形/圆角图标），并升级官网视觉与文案。</li>
+                <li>新增自托管家庭服务端（<code>server/</code>，Python FastAPI + SQLite + Docker）：支持 B 站扫码登录、按 BV 号或收藏夹同步、自定义分类与按设备推送，以及 TV 在线心跳与每日时长远程管控。</li>
+                <li>新增 TV &amp; 手机/平板同源双态适配：支持手机竖屏信息流、内嵌 Web 家长后台、<code>MediaSessionService</code> 前台播放、画中画（PiP）、WorkManager 15 分钟定时同步与桌面快捷方式。</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="release-item">
+            <div class="release-meta">
               <span class="release-ver">v1.0.0</span>
               <time datetime="2026-12-07">2026-12-07</time>
             </div>
             <div class="release-body">
               <div class="release-title-row">
                 <h3>首个开源正式版与 AI Agent 自动化接入</h3>
-                <span class="current-pill">最新正式版</span>
               </div>
               <ul>
                 <li>基于 Kotlin + Jetpack Compose + AndroidX TV Material 1.0 + Media3 1.8.0 构建，支持 Android 7.0 – 15（API 24–35）。</li>
@@ -767,10 +796,10 @@ adb -s &lt;电视IP&gt;:5555 shell am start -n com.tvkids.app/.MainActivity \
     <div class="shell">
       <div class="footer-top">
         <div class="brand">
-          <img class="brand-logo" src="./assets/favicon.svg" alt="KidBox 图标" width="38" height="38" />
+          <img class="brand-logo" src="./assets/kidbox-icon.png" alt="KidBox 图标" width="38" height="38" />
           <span class="brand-text">
             <strong>KidBox</strong>
-            <small>童趣纯净 Android TV 播放器</small>
+            <small>童趣纯净 Android TV &amp; 移动播放器</small>
           </span>
         </div>
 
