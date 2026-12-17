@@ -2,9 +2,6 @@
   <img src="docs/assets/kidbox-logo.png" alt="KidBox Logo" width="180" />
   <h1>KidBox</h1>
   <p><strong>专为 12 岁以下儿童打造的纯净 Android TV &amp; 手机平板影视播放器</strong></p>
-  <p>
-    Android 7.0 – 15 (API 24–35) · 本地 / U 盘 · 局域网 SMB2/3 · 4K HDR · 可选 B 站家庭管理服务端 · 零广告
-  </p>
 </div>
 
 ---
@@ -130,7 +127,7 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 
 ### 方式四：部署 KidBox 家庭服务端（可选，支持 B 站片源与远程管理）
 
-如需使用 B 站片源管理与多设备时长远程管控，可在 NAS 或局域网主机部署 `server/` 服务（待 `bilibili_tv_management_system` 合入后可用）：
+如需使用 B 站片源管理与多设备时长远程管控，可在 NAS 或局域网主机部署 `server/` 服务
 
 ```bash
 # 使用 Docker Compose 一键启动（默认监听 8099 端口，数据持久化在 ./data）
